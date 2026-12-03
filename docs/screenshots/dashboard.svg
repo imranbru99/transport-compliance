@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#fbfbfd"/>
+<rect x="0" y="0" width="1440" height="8" rx="0" fill="#be123c"/>
+<text x="40" y="56" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="22" font-weight="700" text-anchor="start">Primeline</text>
+<text x="40" y="84" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="500" text-anchor="start">Transport Compliance</text>
+<rect x="1040" y="32" width="360" height="48" rx="14" fill="#f7e3e8"/>
+<text x="1220" y="62" fill="#be123c" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Toronto · CAD</text>
+<text x="40" y="150" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="start">RUNS TODAY</text>
+<text x="40" y="188" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="30" font-weight="700" text-anchor="start">CAD 100,236</text>
+<text x="390" y="150" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="start">OPEN LOADS</text>
+<text x="390" y="188" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="30" font-weight="700" text-anchor="start">49</text>
+<text x="740" y="150" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="start">ON SHIFT</text>
+<text x="740" y="188" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="30" font-weight="700" text-anchor="start">11</text>
+<text x="1090" y="150" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="start">HST 13%</text>
+<text x="1090" y="188" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="30" font-weight="700" text-anchor="start">13%</text>
+<line x1="40" y1="214" x2="1400" y2="214" stroke="#e6eaf0" stroke-width="1"/>
+<text x="40" y="252" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="start">CONTROL</text>
+<text x="460" y="252" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="start">PERSON</text>
+<text x="860" y="252" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="start">STATE</text>
+<text x="1400" y="252" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="end">AMOUNT</text>
+<rect x="28" y="272" width="1384" height="60" rx="12" fill="#f5f7fb"/>
+<text x="40" y="300" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="650" text-anchor="start">Control 1</text>
+<text x="460" y="300" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="500" text-anchor="start">Mateo Almeida</text>
+<rect x="860" y="284" width="110" height="26" rx="13" fill="#f7e3e8"/>
+<text x="915" y="302" fill="#be123c" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Rolling</text>
+<text x="1400" y="300" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">CAD 4,113</text>
+<text x="40" y="368" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="650" text-anchor="start">Control 2</text>
+<text x="460" y="368" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="500" text-anchor="start">Sofia Costa</text>
+<rect x="860" y="352" width="110" height="26" rx="13" fill="#f7e3e8"/>
+<text x="915" y="370" fill="#be123c" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Loading</text>
+<text x="1400" y="368" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">CAD 4,137</text>
+<rect x="28" y="408" width="1384" height="60" rx="12" fill="#f5f7fb"/>
+<text x="40" y="436" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="650" text-anchor="start">Control 3</text>
+<text x="460" y="436" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="500" text-anchor="start">Camila Almeida</text>
+<rect x="860" y="420" width="110" height="26" rx="13" fill="#f7e3e8"/>
+<text x="915" y="438" fill="#be123c" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Delivered</text>
+<text x="1400" y="436" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">CAD 4,161</text>
+<text x="40" y="504" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="650" text-anchor="start">Control 4</text>
+<text x="460" y="504" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="500" text-anchor="start">Andre Costa</text>
+<rect x="860" y="488" width="110" height="26" rx="13" fill="#f7e3e8"/>
+<text x="915" y="506" fill="#be123c" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Delayed</text>
+<text x="1400" y="504" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">CAD 4,185</text>
+<rect x="28" y="544" width="1384" height="60" rx="12" fill="#f5f7fb"/>
+<text x="40" y="572" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="650" text-anchor="start">Control 5</text>
+<text x="460" y="572" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="500" text-anchor="start">Isabella Almeida</text>
+<rect x="860" y="556" width="110" height="26" rx="13" fill="#f7e3e8"/>
+<text x="915" y="574" fill="#be123c" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Rolling</text>
+<text x="1400" y="572" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">CAD 4,135</text>
+<text x="40" y="640" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="650" text-anchor="start">Control 6</text>
+<text x="460" y="640" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="500" text-anchor="start">Leo Costa</text>
+<rect x="860" y="624" width="110" height="26" rx="13" fill="#f7e3e8"/>
+<text x="915" y="642" fill="#be123c" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Loading</text>
+<text x="1400" y="640" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">CAD 4,159</text>
+<rect x="28" y="680" width="1384" height="60" rx="12" fill="#f5f7fb"/>
+<text x="40" y="708" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="650" text-anchor="start">Control 7</text>
+<text x="460" y="708" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="500" text-anchor="start">Maya Almeida</text>
+<rect x="860" y="692" width="110" height="26" rx="13" fill="#f7e3e8"/>
+<text x="915" y="710" fill="#be123c" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Delivered</text>
+<text x="1400" y="708" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">CAD 4,183</text>
+<text x="40" y="776" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="650" text-anchor="start">Control 8</text>
+<text x="460" y="776" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="500" text-anchor="start">Owen Costa</text>
+<rect x="860" y="760" width="110" height="26" rx="13" fill="#f7e3e8"/>
+<text x="915" y="778" fill="#be123c" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Delayed</text>
+<text x="1400" y="776" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">CAD 4,207</text>
+</svg>
